@@ -1,0 +1,10 @@
+{"stand": "2026-12-30", "pflanzen": [
+{"id": "monstera", "name": "Monstera", "spitz": "", "last": "2026-12-29", "snooze": "", "winter": 10, "sommer": 7, "bild": "monstera", "r": 0.879, "size": 1, "off": 0},
+{"id": "efeutute", "name": "Efeutute", "spitz": "Nädle", "last": "2026-12-29", "snooze": "", "winter": 10, "sommer": 7, "bild": "efeutute", "r": 1.202, "size": 0.62, "off": 0},
+{"id": "pilea", "name": "Pilea", "spitz": "Nädle", "last": "2026-12-29", "snooze": "", "winter": 8, "sommer": 6, "bild": "pilea", "r": 1.139, "size": 0.62, "off": 0.13},
+{"id": "hahnii", "name": "Hahnii", "spitz": "", "last": "2026-12-29", "snooze": "", "winter": 21, "sommer": 14, "bild": "hahnii", "r": 0.854, "size": 0.66, "off": 0},
+{"id": "golden", "name": "Golden", "spitz": "", "last": "2026-12-29", "snooze": "", "winter": 21, "sommer": 14, "bild": "golden", "r": 0.83, "size": 0.66, "off": 0},
+{"id": "geldbaum", "name": "Geldbaum", "spitz": "", "last": "2026-12-29", "snooze": "", "winter": 21, "sommer": 14, "bild": "geldbaum", "r": 0.82, "size": 0.61, "off": 0},
+{"id": "gelbrand", "name": "Gelbrand", "spitz": "", "last": "2026-12-29", "snooze": "", "winter": 28, "sommer": 18, "bild": "gelbrand", "r": 0.832, "size": 0.76, "off": 0},
+{"id": "zeylanica", "name": "Zeylanica", "spitz": "", "last": "2026-12-29", "snooze": "", "winter": 28, "sommer": 18, "bild": "zeylanica", "r": 0.554, "size": 1, "off": 0}
+]}
