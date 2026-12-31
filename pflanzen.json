@@ -1,4 +1,4 @@
-{"stand": "2026-12-30", "pflanzen": [
+{"stand": "2026-12-31", "pflanzen": [
 {"id": "monstera", "name": "Monstera", "spitz": "", "last": "2026-12-29", "snooze": "", "winter": 10, "sommer": 7, "bild": "monstera", "r": 0.879, "size": 1, "off": 0},
 {"id": "efeutute", "name": "Efeutute", "spitz": "Nädle", "last": "2026-12-29", "snooze": "", "winter": 10, "sommer": 7, "bild": "efeutute", "r": 1.202, "size": 0.62, "off": 0},
 {"id": "pilea", "name": "Pilea", "spitz": "Nädle", "last": "2026-12-29", "snooze": "", "winter": 8, "sommer": 6, "bild": "pilea", "r": 1.139, "size": 0.62, "off": 0.13},
